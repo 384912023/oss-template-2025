@@ -10,8 +10,7 @@
 ## 参考文献
 
 - https://e-words.jp/w/コミット.html
-- https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://wa3.i-3-i.info/word141.html&ved=2ahUKEwjEtMfc5e2QAxU03zQHHTxUEYkQFnoECBwQAQ&usg=AOvVaw38ekZXqru5K6k0mwvZse0H
-
+- https://wa3.i-3-i.info/word141.html
 ## 作成者
 
 - 氏名: 峰尾夏樹
